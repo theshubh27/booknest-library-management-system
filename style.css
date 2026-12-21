@@ -784,11 +784,20 @@ input[type=password]:focus, input[type=tel]:focus, input[type=date]:focus{
   background-attachment:fixed;
 }
 /* the masthead stays dark navy in both themes */
-:root[data-theme="light"] header{
-  --ink:#e8f6f5; --muted:rgba(232,246,245,.62); --faint:rgba(232,246,245,.38);
-  --teal:#5BC0BE; --aqua:#6FFFE9; --line:rgba(58,80,107,.85);
-  --red:#ff7b72; --red-soft:rgba(255,123,114,.14);
+
+:root[data-theme="light"] header {
+  --ink: #FFFFFF;
+  --muted: rgba(255,255,255,.75);
+  --faint: rgba(255,255,255,.5);
+  --teal: #477BDB;
+  --aqua: #8DB4FF;
+  --line: rgba(255,255,255,.18);
+  --red: #FF7B72;
+  --red-soft: rgba(255,123,114,.14);
+
+  background: linear-gradient(145deg, #1D3158, #101B35);
 }
+
 :root[data-theme="light"] .seat:hover{box-shadow:0 10px 22px -10px rgba(15,118,110,.45);}
 :root[data-theme="light"] .tab-btn.active{box-shadow:0 6px 18px -6px rgba(15,118,110,.5);}
 :root[data-theme="light"] #toast{box-shadow:0 12px 30px rgba(11,19,43,.18), 0 0 0 4px rgba(15,118,110,.1);}
@@ -980,14 +989,42 @@ input[type=search]:focus{outline:none;border-color:var(--aqua);box-shadow:var(--
    shadows, glows, blur or hover "lift". Kept as the last block so it
    wins over everything above; delete it to get the soft look back.
    ========================================================== */
-:root, :root[data-theme="light"]{
-  --radius:8px;
-  --radius-sm:6px;
-  --shadow:none;
-  --ring:0 0 0 2px var(--aqua);        /* focus ring: a solid outline, no blur */
-  --modal-bg:var(--surface);
-  --surface-fade:var(--surface);
+
+:root[data-theme="light"] {
+  --ink: #101B35;
+  --muted: #64748B;
+  --faint: #94A3B8;
+
+  --bg: #F3F6FC;
+  --surface: #FFFFFF;
+  --line: #DCE4F0;
+  --line-soft: #E8EDF5;
+
+  --navy-600: #477BDB;
+  --teal: #477BDB;
+  --aqua: #6B9BFA;
+  --teal-2: #3568C8;
+
+  --red: #DC5555;
+  --red-soft: rgba(220,85,85,.1);
+
+  --on-accent: #FFFFFF;
+  --field-bg: #FFFFFF;
+  --surface-fade: rgba(255,255,255,.8);
+  --glass: rgba(255,255,255,.92);
+  --hover-tint: rgba(71,123,219,.08);
+  --th-bg: #EDF2FA;
+  --row-hover: rgba(71,123,219,.06);
+  --empty-bg: #F8FAFD;
+  --overlay: rgba(16,27,53,.55);
+  --modal-bg: #FFFFFF;
+
+  --shadow: 0 10px 30px -14px rgba(16,27,53,.12);
+  --ring: 0 0 0 3px rgba(71,123,219,.2);
+
+  color-scheme: light;
 }
+
 @keyframes fade{from{opacity:0;}to{opacity:1;}}
 @keyframes pop{from{opacity:0;}to{opacity:1;}}
 

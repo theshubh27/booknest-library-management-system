@@ -48,6 +48,8 @@
   <button class="tab-btn" data-tab="lostfound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>Lost &amp; Found</button>
   <button class="tab-btn member-only" data-tab="dashboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>My dashboard</button>
   <button class="tab-btn staff-only" data-tab="admin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Admin</button>
+  <button class="tab-btn staff-only" data-tab="activity">Recent Activity</button>
+  
 </div>
 
 <main>
@@ -81,13 +83,6 @@
     style="font-size:1.05rem;margin-bottom:6px;">
   Recent activity
 </h3>
-
-<div id="activityList" class="staff-only"></div>
-
-<div id="activityEmpty" class="empty staff-only"
-     style="display:none;">
-  Nothing has happened yet today.
-</div>
 
   </section>
 
@@ -214,6 +209,22 @@
     <div class="subpanel" id="sub-members"></div>
     <div class="subpanel" id="sub-wifi"></div>
   </section>
+
+  <!-- RECENT ACTIVITY -->
+<section id="activity" class="staff-only">
+
+  <div class="panel-head">
+    <h2>Recent Activity</h2>
+  </div>
+
+  <div id="activityList"></div>
+
+  <div id="activityEmpty" class="empty"
+       style="display:none;">
+    Nothing has happened yet today.
+  </div>
+
+</section>
 
   <p class="shared-note">Everything here is shared live — changes made on any device appear for everyone within a few seconds. Members can <strong>log in</strong> to book a seat; only library staff can edit the rest, using <strong>Staff login</strong> at the top.</p>
 </main>

@@ -74,10 +74,21 @@
     <div id="noticeList"></div>
     <div id="noticeEmpty" class="empty" style="display:none;">No notices right now.</div>
 
-    <hr class="rule">
-    <h3 style="font-size:1.05rem;margin-bottom:6px;">Recent activity</h3>
-    <div id="activityList"></div>
-    <div id="activityEmpty" class="empty" style="display:none;">Nothing has happened yet today. Check a book out, take a seat, or mark attendance to see it here.</div>
+    
+<hr class="rule staff-only">
+
+<h3 class="staff-only"
+    style="font-size:1.05rem;margin-bottom:6px;">
+  Recent activity
+</h3>
+
+<div id="activityList" class="staff-only"></div>
+
+<div id="activityEmpty" class="empty staff-only"
+     style="display:none;">
+  Nothing has happened yet today.
+</div>
+
   </section>
 
   <!-- BOOKS -->

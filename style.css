@@ -190,8 +190,29 @@ main{
   padding:34px 20px 70px;
 }
 section{display:none;}
-section.active{display:block;animation:fade .3s ease;}
-@keyframes fade{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+section.active {
+  display: block;
+  animation: appleSlide 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes appleSlide {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.985);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  section.active {
+    animation: none;
+  }
+}
 
 .panel-head{
   display:flex;
@@ -1088,5 +1109,7 @@ button.btn.danger:hover{background:var(--red);border-color:var(--red);opacity:.8
 .big-seat, .hold-timer{text-shadow:none;}
 
 @media (prefers-reduced-motion:no-preference){
-  section.active, .subpanel.active{animation:fade .15s ease;}
+  section.active, .subpanel.active {
+  animation: appleSlide 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
 }

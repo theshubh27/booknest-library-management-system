@@ -140,7 +140,7 @@ function openMemberAuth(mode){
     body: reg ? `
       <input type="text" id="mbName" placeholder="Full name" autocomplete="name" maxlength="60">
       <input type="text" id="mbNo" placeholder="AKGEC email address" autocomplete="username" maxlength="60" autocapitalize="off" spellcheck="false">
-      <p class="hint">Use your official AKGEC email (example: shubham26153148@akgec.ac.in).</p>
+      <p class="hint">Use your official AKGEC email (example: student12345@akgec.ac.in).</p>
       <input type="password" id="mbPass" placeholder="Password (6+ characters)" autocomplete="new-password">
       <input type="password" id="mbPass2" placeholder="Repeat password" autocomplete="new-password">`
     : `

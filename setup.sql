@@ -387,7 +387,9 @@ begin
   mno := btrim(coalesce(p_member_no, ''));
   nm := btrim(coalesce(p_name, ''));
   if length(nm) < 2 or length(nm) > 60 then return jsonb_build_object('ok', false, 'error', 'name'); end if;
-  if mno !~ '^[A-Za-z0-9._@-]{3,30}$' then return jsonb_build_object('ok', false, 'error', 'id'); end if;
+  if mno !~* '^[A-Za-z0-9._-]+@akgec\.ac\.in$' then
+  return jsonb_build_object('ok', false, 'error', 'id');
+  end if;
   if length(coalesce(p_pass, '')) < 6 or length(p_pass) > 72 then return jsonb_build_object('ok', false, 'error', 'pass'); end if;
 
   select count(*) into recent from booknest_members where created_at > now() - interval '1 hour';
@@ -418,6 +420,9 @@ as $$
 declare m record; fails integer; mno text; tok text;
 begin
   mno := lower(btrim(coalesce(p_member_no, '')));
+  if mno !~ '^[a-z0-9._-]+@akgec\.ac\.in$' then
+    return jsonb_build_object('ok', false, 'error', 'bad');
+  end if;
   select count(*) into fails from booknest_member_attempts
    where member_no = mno and at > now() - interval '10 minutes';
   if fails >= 8 then return jsonb_build_object('ok', false, 'locked', true); end if;

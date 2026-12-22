@@ -1,7 +1,7 @@
 /* ============================================================
    BookNest — member accounts, seat booking, Wi-Fi, personal dashboard
 
-   Members have their own login (member / student ID + password).
+   Members have their own login (AKGEC email address + password).
    Every rule (one seat per member, who may see the Wi-Fi password,
    hold timers) is enforced by the database functions in setup.sql —
    this file only draws the screens and calls them.
@@ -139,12 +139,12 @@ function openMemberAuth(mode){
              : 'Log in to book a seat, get the Wi‑Fi password and see your dashboard.',
     body: reg ? `
       <input type="text" id="mbName" placeholder="Full name" autocomplete="name" maxlength="60">
-      <input type="text" id="mbNo" placeholder="Member / student ID" autocomplete="username" maxlength="30" autocapitalize="off" spellcheck="false">
-      <p class="hint">3–30 letters, numbers, dots, dashes or @.</p>
+      <input type="text" id="mbNo" placeholder="AKGEC email address" autocomplete="username" maxlength="60" autocapitalize="off" spellcheck="false">
+      <p class="hint">Use your official AKGEC email (example: shubham26153148@akgec.ac.in).</p>
       <input type="password" id="mbPass" placeholder="Password (6+ characters)" autocomplete="new-password">
       <input type="password" id="mbPass2" placeholder="Repeat password" autocomplete="new-password">`
     : `
-      <input type="text" id="mbNo" placeholder="Member / student ID" autocomplete="username" maxlength="30" autocapitalize="off" spellcheck="false">
+      <input type="text" id="mbNo" placeholder="AKGEC email address" autocomplete="username" maxlength="60" autocapitalize="off" spellcheck="false">
       <input type="password" id="mbPass" placeholder="Password" autocomplete="current-password">
       <label class="check"><input type="checkbox" id="mbRemember" checked> Keep me logged in on this device</label>`,
     confirmText: reg ? 'Create account' : 'Log in',
@@ -155,13 +155,17 @@ function openMemberAuth(mode){
     }],
     onConfirm: async () => {
       const no = mbEl('mbNo').value.trim();
+      if (!no.toLowerCase().endsWith('@akgec.ac.in')) {
+          setFormError('Only official AKGEC email addresses are allowed.');
+          return false;
+        }
       const pass = mbEl('mbPass').value;
       let r;
       try{
         if(reg){
           const name = mbEl('mbName').value.trim();
           if(name.length < 2){ setFormError('Enter your full name'); return false; }
-          if(!/^[A-Za-z0-9._@-]{3,30}$/.test(no)){ setFormError('ID: 3–30 letters, numbers, . - _ or @'); return false; }
+          if(!/^[A-Za-z0-9._-]+@akgec\.ac\.in$/i.test(no)){ setFormError('ID: 3–30 letters, numbers, . - _ or @'); return false; }
           if(pass.length < 6){ setFormError('Password must be at least 6 characters'); return false; }
           if(pass !== mbEl('mbPass2').value){ setFormError('The two passwords do not match'); return false; }
           r = await mbApi('member_register', {p_member_no: no, p_name: name, p_pass: pass});
@@ -594,7 +598,7 @@ async function demoRpc(name, a){
     case 'member_register': {
       const no = String(a.p_member_no || '').trim(), nm = String(a.p_name || '').trim(), pw = String(a.p_pass || '');
       if(nm.length < 2 || nm.length > 60) return {ok: false, error: 'name'};
-      if(!/^[A-Za-z0-9._@-]{3,30}$/.test(no)) return {ok: false, error: 'id'};
+      if(!/^[A-Za-z0-9._-]+@akgec\.ac\.in$/i.test(no)) return {ok: false, error: 'id'};
       if(pw.length < 6) return {ok: false, error: 'pass'};
       if(DEMO.members.some(x => x.memberNo.toLowerCase() === no.toLowerCase())) return {ok: false, error: 'taken'};
       const m = {id: DEMO.nextId++, name: nm, memberNo: no, pass: pw, active: true, created: Date.now()};

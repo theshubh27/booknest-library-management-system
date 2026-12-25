@@ -1,0 +1,144 @@
+[
+  {
+    "title": "Advanced Engineering Mathematics",
+    "author": "Erwin Kreyszig",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Calculus and Linear Algebra",
+    "courseCode": "AAS103D"
+  },
+  {
+    "title": "Higher Engineering Mathematics",
+    "author": "B. V. Ramana",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Calculus and Linear Algebra",
+    "courseCode": "AAS103D"
+  },
+  {
+    "title": "Engineering Physics",
+    "author": "Katiyar and Pandey",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Quantum Physics and Applications",
+    "courseCode": "AAS101E"
+  },
+  {
+    "title": "Introduction to Quantum Mechanics",
+    "author": "David J. Griffiths",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Quantum Physics and Applications",
+    "courseCode": "AAS101E"
+  },
+  {
+    "title": "Engineering Chemistry",
+    "author": "Jain and Jain",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Applied Chemistry for Smart Systems",
+    "courseCode": "AAS102D"
+  },
+  {
+    "title": "Green Chemistry: Theory and Practice",
+    "author": "Anastas and Warner",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Applied Chemistry for Smart Systems",
+    "courseCode": "AAS102D"
+  },
+  {
+    "title": "Basic Electrical Engineering",
+    "author": "D.C. Kulshreshtha",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Fundamentals of Electrical Engineering",
+    "courseCode": "AEE101A"
+  },
+  {
+    "title": "Fundamentals of Electric Circuits",
+    "author": "Alexander and Sadiku",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Fundamentals of Electrical Engineering",
+    "courseCode": "AEE101A"
+  },
+  {
+    "title": "Electronic Devices and Circuit Theory",
+    "author": "Boylestad and Nashelsky",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Fundamentals of Electronics Engineering",
+    "courseCode": "AEC101A"
+  },
+  {
+    "title": "Problem Solving and Programming in C",
+    "author": "Sridhar and Hariharan",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Programming Languages",
+    "courseCode": "ACS101"
+  },
+  {
+    "title": "Python Programming",
+    "author": "Sridhar, Indumathi and Hariharan",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Programming Languages",
+    "courseCode": "ACS101"
+  },
+  {
+    "title": "Indian Knowledge Systems",
+    "author": "Kapil Kapoor and Avadhesh Kumar Singh",
+    "category": "Humanities",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Introduction to Indian Knowledge System",
+    "courseCode": "AAS104"
+  },
+  {
+    "title": "Introduction to Indian Knowledge Systems",
+    "author": "B. Mahadevan, Vinayak Rajat Bhat and Nagendra Pavana R.N.",
+    "category": "Humanities",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Introduction to Indian Knowledge System",
+    "courseCode": "AAS104"
+  },
+  {
+    "title": "Technical Communication",
+    "author": "Meenakshi Raman and Sangeeta Sharma",
+    "category": "Communication",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Professional Communication and Technical Writing",
+    "courseCode": "AAS105"
+  },
+  {
+    "title": "Technical Communication: Principles and Practice",
+    "author": "Meenakshi Raman and Sangeeta Sharma",
+    "category": "Communication",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Professional Communication and Technical Writing",
+    "courseCode": "AAS105"
+  },
+  {
+    "title": "Artificial Intelligence: A Modern Approach",
+    "author": "Stuart Russell and Peter Norvig",
+    "category": "Artificial Intelligence",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Introduction to AI and Prompt Engineering",
+    "courseCode": "AAI101"
+  },
+  {
+    "title": "Prompt Engineering for Generative AI",
+    "author": "James Phoenix and Mike Taylor",
+    "category": "Artificial Intelligence",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [1],
+    "subject": "Introduction to AI and Prompt Engineering",
+    "courseCode": "AAI101"
+  }
+]

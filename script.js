@@ -207,7 +207,9 @@ function seedEmptyCollections(){
 }
 
 async function loadAll(){
-  KEYS.forEach(k => setCollection(k, null));   // show the app instantly with defaults
+  if (!CONFIGURED) {
+  KEYS.forEach(k => setCollection(k, null));
+}
   initMemberUI();
   initAdminUI();
   applyRole();
@@ -364,6 +366,8 @@ function renderBooks(){
   const search = document.getElementById('bookSearch').value.trim().toLowerCase();
   const filter = document.getElementById('bookFilter').value;
   const category = document.getElementById('bookCategory').value;
+  const branch = document.getElementById('bookBranch')?.value || 'all';
+  const semester = document.getElementById('bookSemester')?.value || 'all';
   const sort = document.getElementById('bookSort').value;
   const list = document.getElementById('bookList');
 
@@ -376,7 +380,13 @@ function renderBooks(){
       || (filter==='out' && !b.available)
       || (filter==='late' && late);
     const matchesCategory = category==='all' || (category==='__none' ? !cat : cat===category);
-    return hay.includes(search) && matchesFilter && matchesCategory;
+    const matchesBranch = branch === 'all' ||
+  (Array.isArray(b.branch) && b.branch.includes(branch));
+
+  const matchesSemester = semester === 'all' ||
+  (Array.isArray(b.semester) && b.semester.map(String).includes(semester));
+    return hay.includes(search) && matchesFilter &&
+  matchesCategory && matchesBranch && matchesSemester;
   });
 
   shown.sort((a,b)=>{
@@ -403,8 +413,17 @@ function renderBooks(){
       : `<span class="status-pill out">Checked out</span>`;
     let dueLine = (!b.available && b.dueDate) ? `<div class="due ${late?'late':''}">Due ${formatDate(b.dueDate)}${late?' — overdue':''}</div>` : '';
     let borrowerLine = (!b.available && b.borrower) ? `<div class="meta">Held by ${escapeHtml(b.borrower)}</div>` : '';
-    const tags = [(b.category||'').trim(), b.shelf ? 'Shelf ' + b.shelf : '']
-      .filter(Boolean).map(t=>`<span class="chip">${escapeHtml(t)}</span>`).join('');
+    const branches = Array.isArray(b.branch) ? b.branch.join(', ') : (b.branch || '');
+const semesters = Array.isArray(b.semester) ? b.semester.map(s => `Sem ${s}`).join(', ') : (b.semester || '');
+
+const tags = [
+  (b.category || '').trim(),
+  b.shelf ? 'Shelf ' + b.shelf : '',
+  branches,
+  semesters,
+  b.subject || '',
+  b.courseCode || '' 
+].filter(Boolean).map(t => `<span class="chip">${escapeHtml(t)}</span>`).join('');
     return `
     <div class="book-row ${rowClass}">
       <div class="info">
@@ -534,6 +553,8 @@ function openEditBook(id){
 document.getElementById('bookSearch').addEventListener('input', renderBooks);
 document.getElementById('bookFilter').addEventListener('change', renderBooks);
 document.getElementById('bookCategory').addEventListener('change', renderBooks);
+document.getElementById('bookBranch').addEventListener('change', renderBooks);
+document.getElementById('bookSemester').addEventListener('change', renderBooks);
 document.getElementById('bookSort').addEventListener('change', renderBooks);
 document.getElementById('showAddBook').addEventListener('click', ()=>{
   document.getElementById('addBookForm').classList.toggle('open');
@@ -554,6 +575,103 @@ document.getElementById('addBookBtn').addEventListener('click', ()=>{
   showToast('Book added');
 });
 
+/* ---------- BULK BOOK IMPORT ---------- */
+document.getElementById('bulkImportBtn').addEventListener('click', async () => {
+  const fileInput = document.getElementById('bulkBooksFile');
+  const status = document.getElementById('bulkImportStatus');
+  const file = fileInput.files[0];
+
+  if (!isStaff) {
+    showToast('Staff login required');
+    return;
+  }
+
+  if (!file) {
+    status.textContent = 'Please select a JSON file first.';
+    return;
+  }
+
+  try {
+    const imported = JSON.parse(await file.text());
+
+    if (!Array.isArray(imported)) {
+      throw new Error('JSON must contain an array of books.');
+    }
+
+    const existingKeys = new Set(
+      books.map(b => `${(b.title || '').trim().toLowerCase()}|${(b.author || '').trim().toLowerCase()}`)
+    );
+
+    let nextId = books.reduce((max, b) => Math.max(max, Number(b.id) || 0), 0) + 1;
+    let added = 0;
+    let skipped = 0;
+
+    for (const item of imported) {
+      if (!item || typeof item.title !== 'string' || !item.title.trim()) {
+        skipped++;
+        continue;
+      }
+
+      const title = item.title.trim();
+      const author = (item.author || 'Unknown').trim();
+      const key = `${title.toLowerCase()}|${author.toLowerCase()}`;
+
+     const existingBook = books.find(b =>
+  `${(b.title || '').trim().toLowerCase()}|${(b.author || '').trim().toLowerCase()}` === key
+);
+
+if (existingBook) {
+  let updated = false;
+
+  ['branch', 'semester', 'subject', 'courseCode'].forEach(field => {
+    if (item[field] && (!existingBook[field] ||
+        (Array.isArray(existingBook[field]) && existingBook[field].length === 0))) {
+      existingBook[field] = item[field];
+      updated = true;
+    }
+  });
+
+  if (updated) added++;
+  else skipped++;
+
+  continue;
+}
+
+      books.push({
+        id: nextId++,
+        title,
+        author,
+        category: item.category || 'General',
+        shelf: item.shelf || 'UNASSIGNED',
+        available: true,
+        dueDate: null,
+        borrower: null,
+        branch: item.branch || [],
+        semester: item.semester || [],
+        subject: item.subject || '',
+        courseCode: item.courseCode || ''
+      });
+
+      existingKeys.add(key);
+      added++;
+    }
+
+    if (added > 0) {
+      saveBooks();
+      logActivity(`${added} books imported into the catalogue`);
+      renderBooks();
+      renderOverview();
+    }
+
+    status.textContent = `Imported: ${added} | Skipped: ${skipped}`;
+    showToast(`${added} books imported`);
+    fileInput.value = '';
+
+  } catch (error) {
+    status.textContent = error.message;
+    showToast('Import failed. Check your JSON file.');
+  }
+});
 /* ---------- SEATS ---------- */
 function renderSeats(){
   const quiet = document.getElementById('seatGridQuiet');

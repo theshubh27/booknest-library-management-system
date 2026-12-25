@@ -1,0 +1,147 @@
+
+[
+  {
+    "title": "Numerical Methods for Scientific and Engineering Computation",
+    "author": "M. K. Jain, S. R. K. Iyengar and R. K. Jain",
+    "category": "Mathematics",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Numerical Methods",
+    "courseCode": "AAS203D"
+  },
+  {
+    "title": "Introductory Methods of Numerical Analysis",
+    "author": "S. S. Sastry",
+    "category": "Mathematics",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Numerical Methods",
+    "courseCode": "AAS203D"
+  },
+  {
+    "title": "Concepts of Modern Physics",
+    "author": "Arthur Beiser",
+    "category": "Physics",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Quantum Physics and Applications",
+    "courseCode": "AAS201E"
+  },
+  {
+    "title": "Modern Physics",
+    "author": "R. Murugeshan",
+    "category": "Physics",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Quantum Physics and Applications",
+    "courseCode": "AAS201E"
+  },
+  {
+    "title": "Engineering Chemistry",
+    "author": "P. C. Jain and Monica Jain",
+    "category": "Chemistry",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Applied Chemistry for Smart Systems",
+    "courseCode": "AAS202D"
+  },
+  {
+    "title": "A Textbook of Engineering Chemistry",
+    "author": "S. S. Dara and S. S. Umare",
+    "category": "Chemistry",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Applied Chemistry for Smart Systems",
+    "courseCode": "AAS202D"
+  },
+  {
+    "title": "Electrical Technology",
+    "author": "B. L. Theraja",
+    "category": "Electrical Engineering",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Fundamentals of Electrical Engineering",
+    "courseCode": "AEE201A"
+  },
+  {
+    "title": "Basic Electrical Engineering",
+    "author": "V. K. Mehta and Rohit Mehta",
+    "category": "Electrical Engineering",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Fundamentals of Electrical Engineering",
+    "courseCode": "AEE201A"
+  },
+  {
+    "title": "Electronic Devices and Circuits",
+    "author": "J. B. Gupta",
+    "category": "Electronics",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Fundamentals of Electronics Engineering",
+    "courseCode": "AEC201A"
+  },
+  {
+    "title": "Electronic Principles",
+    "author": "Albert Malvino and David Bates",
+    "category": "Electronics",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Fundamentals of Electronics Engineering",
+    "courseCode": "AEC201A"
+  },
+  {
+    "title": "Data Structures Using C",
+    "author": "Reema Thareja",
+    "category": "Computer Science",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Essentials of Data Structure",
+    "courseCode": "ACS201"
+  },
+  {
+    "title": "Data Structures and Algorithms in C",
+    "author": "Adam Drozdek",
+    "category": "Computer Science",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Essentials of Data Structure",
+    "courseCode": "ACS201"
+  },
+  {
+    "title": "Indian Knowledge Systems",
+    "author": "B. Mahadevan, Vinayak Rajat Bhat and Nagendra Pavana R. N.",
+    "category": "Humanities",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Introduction to Indian Knowledge System",
+    "courseCode": "AAS204"
+  },
+  {
+    "title": "Business Communication",
+    "author": "Meenakshi Raman and Prakash Singh",
+    "category": "Communication",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Professional Communication and Technical Writing",
+    "courseCode": "AAS205"
+  },
+  {
+    "title": "Artificial Intelligence: A Modern Approach",
+    "author": "Stuart Russell and Peter Norvig",
+    "category": "Artificial Intelligence",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Introduction to AI and Prompt Engineering",
+    "courseCode": "AAI201"
+  },
+  {
+    "title": "Engineering Mechanics",
+    "author": "S. Timoshenko and D. H. Young",
+    "category": "Mechanical Engineering",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [2],
+    "subject": "Fundamentals of Mechanical Engineering",
+    "courseCode": "AME201A"
+  }
+]

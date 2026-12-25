@@ -1,0 +1,75 @@
+
+[
+  {
+    "title": "Software Engineering",
+    "author": "Ian Sommerville",
+    "category": "Software Engineering",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [6],
+    "subject": "Software Engineering",
+    "courseCode": "BCS601"
+  },
+  {
+    "title": "Software Engineering: A Practitioner's Approach",
+    "author": "Roger S. Pressman and Bruce R. Maxim",
+    "category": "Software Engineering",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [6],
+    "subject": "Software Engineering",
+    "courseCode": "BCS601"
+  },
+  {
+    "title": "Compilers: Principles, Techniques, and Tools",
+    "author": "Alfred V. Aho, Monica S. Lam, Ravi Sethi and Jeffrey D. Ullman",
+    "category": "Computer Science",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [6],
+    "subject": "Compiler Design",
+    "courseCode": "BCS602"
+  },
+  {
+    "title": "Engineering a Compiler",
+    "author": "Keith D. Cooper and Linda Torczon",
+    "category": "Computer Science",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [6],
+    "subject": "Compiler Design",
+    "courseCode": "BCS602"
+  },
+  {
+    "title": "Computer Networks",
+    "author": "Andrew S. Tanenbaum and David J. Wetherall",
+    "category": "Networking",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [6],
+    "subject": "Computer Networks",
+    "courseCode": "BCS603"
+  },
+  {
+    "title": "Computer Networking: A Top-Down Approach",
+    "author": "James F. Kurose and Keith W. Ross",
+    "category": "Networking",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [6],
+    "subject": "Computer Networks",
+    "courseCode": "BCS603"
+  },
+  {
+    "title": "Data Mining: Concepts and Techniques",
+    "author": "Jiawei Han, Micheline Kamber and Jian Pei",
+    "category": "Data Science",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [6],
+    "subject": "Data Mining and Data Warehousing",
+    "courseCode": "Departmental Elective-III"
+  },
+  {
+    "title": "Big Data: Principles and Best Practices of Scalable Realtime Data Systems",
+    "author": "Nathan Marz and James Warren",
+    "category": "Data Science",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [6],
+    "subject": "Big Data",
+    "courseCode": "Departmental Elective-III"
+  }
+]

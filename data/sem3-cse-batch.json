@@ -1,0 +1,147 @@
+
+[
+  {
+    "title": "Higher Engineering Mathematics",
+    "author": "B. S. Grewal",
+    "category": "Mathematics",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Mathematics III",
+    "courseCode": "BAS303"
+  },
+  {
+    "title": "Engineering Mathematics",
+    "author": "K. A. Stroud",
+    "category": "Mathematics",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Mathematics III",
+    "courseCode": "BAS303"
+  },
+  {
+    "title": "A Foundation Course in Human Values and Professional Ethics",
+    "author": "R. R. Gaur, R. Sangal and G. P. Bagaria",
+    "category": "Humanities",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Universal Human Values and Professional Ethics",
+    "courseCode": "BVE301"
+  },
+  {
+    "title": "Effective Technical Communication",
+    "author": "M. Ashraf Rizvi",
+    "category": "Communication",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Technical Communication",
+    "courseCode": "BAS301"
+  },
+  {
+    "title": "Data Structures and Algorithm Analysis in C",
+    "author": "Mark Allen Weiss",
+    "category": "Computer Science",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Data Structure",
+    "courseCode": "BCS301"
+  },
+  {
+    "title": "Data Structures",
+    "author": "Seymour Lipschutz",
+    "category": "Computer Science",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Data Structure",
+    "courseCode": "BCS301"
+  },
+  {
+    "title": "Computer Organization",
+    "author": "Carl Hamacher, Zvonko Vranesic and Safwat Zaky",
+    "category": "Computer Science",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Computer Organization and Architecture",
+    "courseCode": "BCS302"
+  },
+  {
+    "title": "Computer Organization and Architecture",
+    "author": "William Stallings",
+    "category": "Computer Science",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Computer Organization and Architecture",
+    "courseCode": "BCS302"
+  },
+  {
+    "title": "Discrete Mathematics and Its Applications",
+    "author": "Kenneth H. Rosen",
+    "category": "Mathematics",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Discrete Structures and Theory of Logic",
+    "courseCode": "BCS303"
+  },
+  {
+    "title": "Discrete Mathematical Structures",
+    "author": "Bernard Kolman, Robert C. Busby and Sharon Ross",
+    "category": "Mathematics",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Discrete Structures and Theory of Logic",
+    "courseCode": "BCS303"
+  },
+  {
+    "title": "HTML and CSS: Design and Build Websites",
+    "author": "Jon Duckett",
+    "category": "Web Development",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Web Designing Workshop",
+    "courseCode": "BCS353"
+  },
+  {
+    "title": "Learning Web Design",
+    "author": "Jennifer Niederst Robbins",
+    "category": "Web Development",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Web Designing Workshop",
+    "courseCode": "BCS353"
+  },
+  {
+    "title": "Computer Security: Principles and Practice",
+    "author": "William Stallings and Lawrie Brown",
+    "category": "Cyber Security",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Cyber Security",
+    "courseCode": "BCC301"
+  },
+  {
+    "title": "Cybersecurity Essentials",
+    "author": "Charles J. Brooks, Christopher Grow, Philip A. Craig and Donald Short",
+    "category": "Cyber Security",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Cyber Security",
+    "courseCode": "BCC301"
+  },
+  {
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "category": "Programming",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Python Programming",
+    "courseCode": "BCC302"
+  },
+  {
+    "title": "Learning Python",
+    "author": "Mark Lutz",
+    "category": "Programming",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [3],
+    "subject": "Python Programming",
+    "courseCode": "BCC302"
+  }
+]

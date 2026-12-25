@@ -1,0 +1,30 @@
+
+[
+  {
+    "title": "Research Methodology: Methods and Techniques",
+    "author": "C. R. Kothari and Gaurav Garg",
+    "category": "Research",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [8],
+    "subject": "B.Tech Major Project",
+    "courseCode": "BCS851"
+  },
+  {
+    "title": "The Craft of Research",
+    "author": "Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams, Joseph Bizup and William T. FitzGerald",
+    "category": "Research",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [8],
+    "subject": "B.Tech Major Project",
+    "courseCode": "BCS851"
+  },
+  {
+    "title": "Software Engineering Project Management",
+    "author": "John R. McManus",
+    "category": "Project Management",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [8],
+    "subject": "B.Tech Major Project",
+    "courseCode": "BCS851"
+  }
+]

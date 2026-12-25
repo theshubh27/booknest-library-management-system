@@ -1,0 +1,76 @@
+
+[
+  {
+    "title": "Artificial Intelligence",
+    "author": "Elaine Rich and Kevin Knight",
+    "category": "Artificial Intelligence",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [7],
+    "subject": "Artificial Intelligence",
+    "courseCode": "BCS701"
+  },
+  {
+    "title": "Artificial Intelligence: A Guide to Intelligent Systems",
+    "author": "Michael Negnevitsky",
+    "category": "Artificial Intelligence",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [7],
+    "subject": "Artificial Intelligence",
+    "courseCode": "BCS701"
+  },
+  {
+    "title": "Internet of Things: A Hands-On Approach",
+    "author": "Arshdeep Bahga and Vijay Madisetti",
+    "category": "Internet of Things",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [7],
+    "subject": "Internet of Things",
+    "courseCode": "BCS070"
+  },
+  {
+    "title": "Internet of Things",
+    "author": "Raj Kamal",
+    "category": "Internet of Things",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [7],
+    "subject": "Internet of Things",
+    "courseCode": "BCS070"
+  },
+  {
+    "title": "Cloud Computing: Principles and Paradigms",
+    "author": "Rajkumar Buyya, James Broberg and Andrzej Goscinski",
+    "category": "Cloud Computing",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [7],
+    "subject": "Cloud Computing",
+    "courseCode": "BCS071"
+  },
+  {
+    "title": "Cloud Computing",
+    "author": "Thomas Erl, Zaigham Mahmood and Ricardo Puttini",
+    "category": "Cloud Computing",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [7],
+    "subject": "Cloud Computing",
+    "courseCode": "BCS071"
+  },
+  {
+    "title": "Cryptography and Network Security: Principles and Practice",
+    "author": "William Stallings",
+    "category": "Cyber Security",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [7],
+    "subject": "Cryptography and Network Security",
+    "courseCode": "BCS072"
+  },
+  {
+    "title": "Clean Code: A Handbook of Agile Software Craftsmanship",
+    "author": "Robert C. Martin",
+    "category": "Software Development",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [7],
+    "subject": "Design and Development of Applications",
+    "courseCode": "BCS073"
+  }
+]
+

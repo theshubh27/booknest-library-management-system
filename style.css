@@ -1113,3 +1113,123 @@ button.btn.danger:hover{background:var(--red);border-color:var(--red);opacity:.8
   animation: appleSlide 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 }
+
+/* ---------- BULK IMPORT DESIGN ---------- */
+.bulk-import {
+  margin: 18px 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.bulk-import h3 {
+  margin-bottom: 14px;
+}
+
+.bulk-import input[type="file"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+
+.bulk-import input[type="file"]::file-selector-button {
+  margin-right: 12px;
+  padding: 9px 15px;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.bulk-import input[type="file"]::file-selector-button:hover {
+  opacity: 0.85;
+}
+
+.bulk-import button {
+  margin-top: 12px;
+}
+
+#bulkImportStatus {
+  margin-top: 10px;
+  font-size: 13px;
+}
+/* ---------- MOBILE CATALOGUE FILTERS ---------- */
+@media (max-width: 700px) {
+  .toolbar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .toolbar input[type="text"] {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .toolbar select {
+    width: 100%;
+    min-width: 0;
+    font-size: 13px;
+  }
+
+  .book-row {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .book-row .info {
+    min-width: 0;
+    flex: 1 1 100%;
+  }
+
+  .book-row .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .book-row .chip {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
+/* ---------- CATALOGUE DROPDOWN FIX ---------- */
+.toolbar select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  font-family: inherit;
+  font-size: .9rem;
+  font-weight: 500;
+  color: var(--ink);
+
+  background-color: var(--field-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+
+  padding: 11px 36px 11px 14px;
+  min-height: 44px;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23888888' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 13px center;
+  background-size: 14px;
+}
+
+.toolbar select:hover {
+  border-color: var(--aqua);
+}
+
+.toolbar select:focus {
+  outline: none;
+  border-color: var(--aqua);
+  box-shadow: var(--ring);
+}

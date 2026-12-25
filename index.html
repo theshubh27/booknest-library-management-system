@@ -101,6 +101,29 @@
         <option value="late">Overdue</option>
       </select>
       <select id="bookCategory"><option value="all">All categories</option></select>
+      <select id="bookBranch">
+  <option value="all">All Branches</option>
+  <option value="CSE">CSE</option>
+  <option value="CSE (AI & ML)">CSE (AI & ML)</option>
+  <option value="CSE (Data Science)">CSE (Data Science)</option>
+  <option value="IT">IT</option>
+  <option value="ECE">ECE</option>
+  <option value="Electrical Engineering">Electrical Engineering</option>
+  <option value="Mechanical Engineering">Mechanical Engineering</option>
+  <option value="Civil Engineering">Civil Engineering</option>
+</select>
+
+<select id="bookSemester">
+  <option value="all">All Semesters</option>
+  <option value="1">Semester 1</option>
+  <option value="2">Semester 2</option>
+  <option value="3">Semester 3</option>
+  <option value="4">Semester 4</option>
+  <option value="5">Semester 5</option>
+  <option value="6">Semester 6</option>
+  <option value="7">Semester 7</option>
+  <option value="8">Semester 8</option>
+</select>
       <select id="bookSort">
         <option value="title">Sort: title</option>
         <option value="author">Sort: author</option>
@@ -116,6 +139,18 @@
       <input type="text" id="newShelf" placeholder="Shelf">
       <button class="btn" id="addBookBtn">Add book</button>
     </div>
+    <div class="bulk-import staff-only">
+  <h3>Bulk Import Books</h3>
+  <input
+    type="file"
+    id="bulkBooksFile"
+    accept=".json,application/json"
+  >
+  <button class="btn" id="bulkImportBtn">
+    Import Books
+  </button>
+  <p id="bulkImportStatus"></p>
+</div>
     <datalist id="categoryOptions"></datalist>
     <div id="bookList"></div>
   </section>

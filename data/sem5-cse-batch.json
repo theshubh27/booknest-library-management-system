@@ -1,0 +1,75 @@
+
+[
+  {
+    "title": "Database System Concepts",
+    "author": "Abraham Silberschatz, Henry F. Korth and S. Sudarshan",
+    "category": "Database",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [5],
+    "subject": "Database Management System",
+    "courseCode": "BCS501"
+  },
+  {
+    "title": "Fundamentals of Database Systems",
+    "author": "Ramez Elmasri and Shamkant B. Navathe",
+    "category": "Database",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [5],
+    "subject": "Database Management System",
+    "courseCode": "BCS501"
+  },
+  {
+    "title": "HTML and CSS: Design and Build Websites",
+    "author": "Jon Duckett",
+    "category": "Web Development",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [5],
+    "subject": "Web Technology",
+    "courseCode": "BCS502"
+  },
+  {
+    "title": "Learning Web Design",
+    "author": "Jennifer Niederst Robbins",
+    "category": "Web Development",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [5],
+    "subject": "Web Technology",
+    "courseCode": "BCS502"
+  },
+  {
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein",
+    "category": "Computer Science",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [5],
+    "subject": "Design and Analysis of Algorithms",
+    "courseCode": "BCS503"
+  },
+  {
+    "title": "Algorithm Design",
+    "author": "Jon Kleinberg and Éva Tardos",
+    "category": "Computer Science",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [5],
+    "subject": "Design and Analysis of Algorithms",
+    "courseCode": "BCS503"
+  },
+  {
+    "title": "Constitution of India",
+    "author": "D. D. Basu",
+    "category": "Humanities",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [5],
+    "subject": "Constitution of India",
+    "courseCode": "BNC501"
+  },
+  {
+    "title": "Indian Tradition and Culture",
+    "author": "A. L. Basham",
+    "category": "Humanities",
+    "branch": ["CSE", "CSE (AI & ML)", "CSE (Data Science)", "IT"],
+    "semester": [5],
+    "subject": "Essence of Indian Traditional Knowledge",
+    "courseCode": "BNC502"
+  }
+]

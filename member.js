@@ -192,7 +192,9 @@ function openMemberAuth(mode){
         return false;
       }
       const remember = reg ? true : mbEl('mbRemember').checked;
-      mbSetSession(r.token, r.member, remember);
+
+staffSignedOut();
+mbSetSession(r.token, r.member, remember);
       showToast(reg ? `Welcome, ${r.member.name}!` : `Welcome back, ${r.member.name}`);
       goTab('dashboard');
       mbRefresh();

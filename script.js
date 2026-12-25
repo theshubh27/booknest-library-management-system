@@ -1265,8 +1265,18 @@ function openStaffLogin(){
         const r = await rpc('staff_login', {p_pass: pass});
         if(r.locked){ setFormError('Too many wrong attempts. Please try again in 10 minutes.'); return false; }
         if(!r.ok){ setFormError('Wrong password'); return false; }
-        isStaff = true;
-        staffPass = pass;
+
+const oldMemberToken = mbToken || mbStoreGet();
+mbSignedOut('');
+
+if(oldMemberToken){
+  try{
+    await mbApi('member_logout', {p_token: oldMemberToken});
+  }catch(e){}
+}
+
+isStaff = true;
+staffPass = pass;
         storeSet(pass, remember);
         applyRole();
         await syncFromServer();
